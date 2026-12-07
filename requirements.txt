@@ -1,0 +1,14 @@
+python-dotenv
+langchain
+langchain-core
+langchain-community
+langchain-google-genai
+pymupdf
+sentence-transformers
+langchain_huggingface
+pillow
+google
+pandas
+langchain-pinecone
+pinecone
+
